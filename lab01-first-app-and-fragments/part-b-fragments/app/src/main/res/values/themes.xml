@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Victoria_zepedacse162_1bfragmentlab" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.Victoria_zepedacse162_1bfragmentlab" parent="Base.Theme.Victoria_zepedacse162_1bfragmentlab" />
+</resources>
